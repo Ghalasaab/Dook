@@ -1,0 +1,353 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Jost', sans-serif;
+    }
+    
+    body {
+    background: #fff;
+    color: #222;
+    line-height: 1.6;
+    }
+      
+      /* للجوال */
+      @media (max-width: 768px) {
+      .nav-menu {
+      display: none;
+      flex-direction: column;
+      gap: 15px;
+      background-color: white;
+      position: absolute;
+      top: 60px;
+      right: 20px;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      }
+      
+      }
+    /* HERO */
+    .hero {
+      padding: 120px 210px;
+      background: linear-gradient(135deg, #0b3c5d, #50e3c2); /* gradient جذاب */
+      color: white;
+      text-align: center;
+      padding-left: 40px;
+      padding-right: 40px;
+  
+      }
+      .hero-dock{
+        position: absolute;
+        top: 20px;
+        left: 50%;
+        transform: translateX(-50%);
+        font-size: 1.2rem;
+        color: white;
+        margin: 0;
+        z-index: 2;
+        font-weight: 300px;
+      }
+      .hero-container {
+      max-width: 700px;
+      margin: 0 auto;
+      }
+      
+      .hero-headline {
+      font-size: 3.5rem;
+      margin-top: 120px;
+      margin-bottom: 15px;
+      font-weight: 700;
+      line-height: 1.4;
+      }
+      
+      .hero-subtitle {
+      font-size: 1rem;
+      margin-bottom: 80px;
+      line-height: 1.4;
+      }
+      
+      .button.primary.download-up {
+      background-color: #fff;
+      color: #0b3c5d;
+      border: none;
+      padding: 15px 30px;
+      font-size: 1rem;
+      font-weight: 600;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+      
+      .button.primary.download-up:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      }
+  
+      @media (max-width: 768px) {
+        .hero-dock{
+          font-size: 2.2rem;
+        }
+  
+        .hero-headline {
+          font-size: 3rem;
+          }
+          
+          .hero-subtitle {
+          font-size: 1rem;
+          margin-bottom: 20px;
+  
+          }
+          .button.primary.download-up {
+            padding: 10px 24px;
+            font-size: 0.9rem;
+           
+            }
+        }
+    
+    /* SECTIONS */
+    section {
+    padding: 32px 20px;
+    }
+    
+    h2 {
+    margin-bottom: 16px;
+    text-align: center;
+    }
+    
+    /* CARDS */
+    .container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    }
+    
+    .card,
+    .episode,
+    .accordion {
+    background: #f6f6f6;
+    padding: 16px;
+    border-radius: 12px;
+    }
+    
+    .card h3,
+    .episode h3 {
+    margin-bottom: 8px;
+    }
+    
+    .episode ul {
+    padding-left: 16px;
+    }
+  /* Container */
+  .container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    align-items: center;
+    }
+    
+    /* Pain Card */
+    .pain-card {
+    background: #f5f7fb;
+    padding: 20px;
+    border-radius: 16px;
+    text-align: center;
+    width: 350px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    
+    /* Pain navigation buttons */
+    .pain-nav {
+    margin-top: 16px;
+    display: flex;
+    justify-content: space-between;
+    }
+    
+    .pain-nav button {
+    background: #0b3c5d;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    }
+    
+    .pain-nav button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    
+    /* Section Title */
+    .pain-points h2 {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+    color: #0b3c5d;
+    margin-top: 70px;
+    }
+  
+    /*tiiiiiiiiiiiiiiiiiiiiiimeline*/
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      }
+  
+      .timeline h2 {
+        color: #0b3c5d;
+        font-size: 1.8rem;
+        margin-bottom: 30px;
+      }
+      
+      .step {
+      background: #eef3fa;
+      padding: 16px;
+      border-radius: 12px;
+      color: #0b3c5d;
+      text-align: center;
+      }
+  
+      .built-for {
+        padding: 80px 20px;
+        background-color: #f9f9f9;
+        }
+        
+        .built-for-container {
+        display: flex;
+        gap: 40px;
+        justify-content: center;
+        flex-wrap: wrap;
+        }
+        
+        .built-for .card {
+        flex: 1 1 300px;
+        background: white;
+        padding: 30px 20px;
+        border-radius: 15px;
+        text-align: center;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .built-for .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+        }
+        
+        .built-for .icon {
+        font-size: 2.5rem;
+        margin-bottom: 15px;
+        }
+        
+        .built-for h3 {
+        margin-bottom: 10px;
+        font-size: 1.5rem;
+        color: #0b3c5d;
+        
+        }
+        
+        .built-for p {
+        color: #555;
+        font-size: 1rem;
+        line-height: 1.5;
+        }
+        
+        /* للجوال */
+        @media (max-width: 768px) {
+        .built-for-container {
+        flex-direction: column;
+        gap: 20px;
+        }
+        }
+  
+  
+        .logistics-challenges {
+          padding: 80px 20px;
+          background-color: #f9f9f9; /* أو أي لون يناسب theme دوك */
+          }
+          
+          .logistics-challenges .container {
+          max-width: 1200px;
+          margin: 0 auto;
+          }
+          
+          .logistics-challenges .headline {
+          font-size: 2rem;
+          text-align: center;
+          margin-bottom: 50px;
+        color: #0b3c5d;
+  
+          }
+          
+          .challenges-list {
+          display: flex;
+          justify-content: space-between;
+          flex-wrap: wrap;
+          gap: 20px;
+        color: #0b3c5d;
+  
+          }
+          
+          .challenge {
+          flex: 1 1 30%;
+          background-color: white;
+          padding: 20px;
+          border-radius: 10px;
+          text-align: center;
+          box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+          }
+          
+          .challenge h3 {
+          margin-bottom: 15px;
+          font-size: 1.2rem;
+          }
+          
+          .challenge p {
+          font-size: 0.95rem;
+          color: #555;
+          }
+          
+          /* للجوال */
+          @media (max-width: 768px) {
+          .challenges-list {
+          flex-direction: column;
+          }
+          .challenge {
+          flex: 1 1 100%;
+          }
+          }
+    
+    /* FAQ */
+    .faq-item input {
+      display: none;
+      }
+      
+      .faq-item p {
+      display: none;
+      margin-top: 8px;
+      color: #0b3c5d;
+  
+      }
+      
+      .faq-item input:checked + label + p {
+      display: block;
+      }
+      
+      .faq-item label {
+      display: block;
+      background: #0b3c5d;
+      color: white;
+      padding: 12px;
+      border-radius: 8px;
+      margin-top: 12px;
+      }
+    
+    @media (max-width: 768px) {
+      .hero {
+      flex-direction: column;
+      text-align: center;
+      }
+      }
